@@ -1,6 +1,17 @@
 [package]
-name = "celestron-cpwi-rs"
+name = "scopedeck"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.85"
+authors = ["Arunkumar Mourougappane <amouroug.dev@gmail.com>"]
+description = "Telescope control for Celestron mounts over WiFi, written in Rust. Unofficial; not affiliated with Celestron."
+license = "GPL-3.0-or-later"
+readme = "README.md"
+repository = "https://github.com/arunkumar-mourougappane/scopedeck"
+homepage = "https://github.com/arunkumar-mourougappane/scopedeck"
+documentation = "https://docs.rs/scopedeck"
+keywords = ["telescope", "astronomy", "celestron", "wifi", "tui"]
+categories = ["hardware-support", "command-line-utilities", "science"]
+exclude = [".gitignore", ".github/"]
 
 [dependencies]
